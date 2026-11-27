@@ -1,3 +1,12 @@
+# Moved into RIOT's main repository
+
+This repository, up to before this note has been added, was merged into RIOT's main repostiory at <https://github.com/RIOT-OS/RIOT>.
+
+Its files are left in place here to ease transitions,
+but the repository will eventually be archived.
+
+---
+
 This crate contains wrappers around the [RIOT Operating
 System](https://riot-os.org/)'s C API exposed by riot-sys and
 makes an attempt to provide idiomatic Rust wrappers (eg. implementing
